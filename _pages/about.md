@@ -8,6 +8,7 @@ redirect_from:
 
 News
 ======
+* **[2026.11]** One paper is accepted by <font color=red>KDD</font>!<br/>
 * **[2026.06]** One paper is accepted by <font color=red>IEEE TKDE</font>!<br/>
 * **[2026.04]** One paper is accepted by <font color=red>SIGIR 2026</font>!<br/>
 * **[2025.11]** One paper is accepted by <font color=red>SIGMOD 2026</font>!<br/>
@@ -40,15 +41,16 @@ Research Interest
 * **Graph Learning.** Graph Neural Networks<br/>
 * **Approximate Nearest Neighbors Search.** Graph-based ANNS, PQ-based ANNS<br/>
 * **Big Data.** Approximate Query Processing, Distributed Data Processing<br/>
+* **AI4Science.** AI-driven Oceanography<br/>
 
 Service
 ======
 * Senior Member of CCF (CCF高级会员)
 * Executive Member of CCF Database Committee (数据库专委会执行委员)
 * Executive Member of CCF Information Systems Committee（信息系统专委会执行委员）
-* PC members of Top-tier conferences: ICDE'27,25,23, ICML'25, ICDE'25,23, NeurIPS'25,24, KDD'26,25,24,23, WWW'26,25,24,23, IJCAI'25,24,23, AAAI'26,25,24,23, SIGIR'26,25,24, ACL'24, ECAI'24,23, SDM'24,23, PAKDD'23,22,21,20
+* PC members of Top-tier conferences: ICDE'27,25,23, KDD'27,26,25,24,23, WWW'27,26,25,24,23, AAAI'27,26,25,24,23, ICLR'27,26, ICML'26,25, NeurIPS'25,24, SIGIR'26,25,24, ACL'24, ECAI'25,24,23, SDM'24,23
 * Reviewer of IEEE TKDE, ACM TKDD, ACM TOIS, IEEE TBD, KBS, ESWA, Information Science, KAIS, DMKD
-* Editorial Board: Data Intelligence
+* Editorial Board: Data Intelligence, The Knowledge Engineering Review
 
 Education
 ======
@@ -70,18 +72,21 @@ Work experience
 
 Projects
 ======
-* Host <font color=red>1</font> Primay R&D Plan of Zhejiang
-  * 浙江省”尖兵“”领雁“研发攻关计划项目，<font color=blue>未来实验室数字化建设关键技术研究与应用示范，项目负责人</font>，2023.1-2025.12，在研
+* Host <font color=red>1</font> Task of National Key R&D Program of China
+  * 国家重点研发计划战略性科技创新合作项目，<font color=blue>课题负责人</font>，2026.6-2029.5，在研
 * Host <font color=red>3</font> National Natural Science Foundation of China
   * 国家自然科学基金面上项目（No. 62572162），<font color=blue>语义感知的大规模信息网络高内聚社区搜索技术研究，项目负责人</font>，2026.1-2029.12，在研
   * 国家自然科学基金面上项目（No. 62072149），<font color=blue>语义驱动的知识图谱近似图查询关键技术研究，项目负责人</font>，2021.1-2024.12，结题
   * 国家自然科学基金青年项目（No. 61602410），<font color=blue>面向大数据近似查询应用的在线聚集融合机制与优化研究，项目负责人</font>，2017.1-2019.12，结题
+* Host <font color=red>1</font> Primay R&D Plan of Zhejiang
+  * 浙江省”尖兵“”领雁“研发攻关计划项目，<font color=blue>未来实验室数字化建设关键技术研究与应用示范，项目负责人</font>，2023.1-2025.12，在研
 * Host <font color=red>1</font> National Natural Science Foundation of Zhejiang Province
 * Participated in <font color=red>6</font> National Natural Science Foundation of China
 * Participated in <font color=red>3</font> Zhejiang Province Key R&D Program
 
 Conference Papers
 ======
+* **Yuxiang Wang***, Yikai Cai, Zhiyuan Yu, Chengjie Gu, Tianxing Wu, Yingjie Xia, Xiangyu Ke, Xiaoliang Xu. The Pulse of Information Networks: Identifying Top-$r$ Turning Points of Evolving Communities. <i><font color=blue>KDD 2027</font></i>. <font color=red>(CCF A)</font>
 * Jing Qi, **Yuxiang Wang***, Zhiyuan Yu, Xiaoliang Xu, Yuanshi Zheng, Tianxing Wu. Multi-Faceted Continual Knowledge Graph Embedding for Semantic-Aware Link Prediction. <i><font color=blue>SIGIR 2026</font></i>. <font color=red>(CCF A)</font>
 * Qiang Yue, Mengzhao Wang, Xiaoliang Xu, Cheng Long, **Yuxiang Wang**, Jiahui Wang. Efficient and Robust Out-of-Distribution Vector Similarity Search with Cross-Distribution Monotonic Graph. <i><font color=blue>SIGMOD 2026</font></i>. <font color=red>(CCF A)</font>
 * Shuzhan Ye, Lu Chen, Zhikun Zhang, Yunjun Gao, **Yuxiang Wang**, Xiaoliang Xu. PrivAGS: Differentially Private Attributed Graph Synthesis. <i><font color=blue>SIGMOD 2026</font></i>. <font color=red>(CCF A)</font>
