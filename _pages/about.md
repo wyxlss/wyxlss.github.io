@@ -87,7 +87,7 @@ Projects
 
 Conference Papers
 ======
-* Mengzhao Wang, Haonan Dai, Anmin Chen, Chaoqi Yao, Xiaoliang Xu, **Yuxiang Wang***. TBG: Topology-Balanced Graph for Efficient and Robust Approximate Nearest Neighbor Search. <i><font color=blue>SIGMOD 2027</font></i>. <font color=red>(CCF A)</font>
+* Mengzhao Wang, Haonan Dai, Anmin Chen, Chaoqi Yao, Xiaoliang Xu, **Yuxiang Wang**. TBG: Topology-Balanced Graph for Efficient and Robust Approximate Nearest Neighbor Search. <i><font color=blue>SIGMOD 2027</font></i>. <font color=red>(CCF A)</font>
 * **Yuxiang Wang***, Yikai Cai, Zhiyuan Yu, Chengjie Gu, Tianxing Wu, Yingjie Xia, Xiangyu Ke, Xiaoliang Xu. The Pulse of Information Networks: Identifying Top-$r$ Turning Points of Evolving Communities. <i><font color=blue>SIGKDD 2027</font></i>. <font color=red>(CCF A)</font>
 * Jing Qi, **Yuxiang Wang***, Zhiyuan Yu, Xiaoliang Xu, Yuanshi Zheng, Tianxing Wu. Multi-Faceted Continual Knowledge Graph Embedding for Semantic-Aware Link Prediction. <i><font color=blue>SIGIR 2026</font></i>. <font color=red>(CCF A)</font>
 * Qiang Yue, Mengzhao Wang, Xiaoliang Xu, Cheng Long, **Yuxiang Wang**, Jiahui Wang. Efficient and Robust Out-of-Distribution Vector Similarity Search with Cross-Distribution Monotonic Graph. <i><font color=blue>SIGMOD 2026</font></i>. <font color=red>(CCF A)</font>
